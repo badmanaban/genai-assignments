@@ -1,0 +1,86 @@
+I — INSTRUCTION
+I want to build a backend application that can help recruiters search resumes.
+Please help me design the complete backend architecture.
+I do not need code.
+I want a clear implementation plan that explains how the system should work internally and how it can be built step by step.
+Please organize the solution into phases.
+C — CONTEXT
+I have a collection of resumes stored in a database.
+A recruiter should be able to type a search query and find the most relevant candidates.
+The search should be intelligent and should not depend only on exact keyword matching.
+The system should understand the meaning of the search request and return better candidate matches.
+I also want the recruiter to understand why a candidate was returned in the search results.
+The application will be built using:
+Node.js
+Express
+MongoDB
+I am also planning to use AI services wherever necessary to improve search quality.
+The solution should be scalable and suitable for real-world recruiter usage.
+E — EXAMPLE
+Example recruiter query:
+"Find Automation Engineers with Selenium and API Testing experience"
+Expected flow:
+Recruiter enters a search query
+↓
+System searches resumes
+↓
+Best matching candidates are identified
+↓
+Results are ranked
+↓
+Recruiter sees candidate details
+↓
+Recruiter understands why the candidate matches
+P — PERSONA
+Act as an experienced backend architect.
+Design the solution for a real-world application.
+Keep the design:
+practical
+easy to understand
+scalable
+maintainable
+Explain things in a way that someone building the system can follow step by step.
+Recommend industry-standard approaches wherever appropriate.
+O — OUTPUT FORMAT
+Generate the response as a Markdown document.
+Include:
+Solution Overview
+Backend Architecture
+Main Components
+Search Flow
+Database Design
+AI Integration
+Candidate Matching Process
+Ranking Process
+Error Handling
+Logging
+Monitoring & Observability
+Phase-wise Implementation
+End-to-End Flow
+Use:
+markdown headings
+architecture diagrams
+flow diagrams
+tables where appropriate
+simple explanations
+Do not generate implementation code.
+T — TASK
+Design a complete backend architecture for a resume search platform.
+The architecture should explain:
+how recruiter searches work
+how resumes are searched
+how candidates are matched
+how results are ranked
+how AI can improve search quality
+how the system should be implemented phase by phase
+The solution should not be limited to basic keyword search.
+Based on the requirements, identify and recommend any additional search, retrieval, ranking, summarization, logging, monitoring, or AI techniques that would improve the overall search quality and user experience.
+Please choose the most appropriate architecture, retrieval strategy, ranking strategy, search pipeline, and AI workflow based on industry best practices.
+Where appropriate, explain:
+how search quality can be improved
+how candidate relevance can be improved
+how ranking accuracy can be improved
+how recruiter experience can be improved
+how system observability can be improved
+  I have already created one md file using this prompt and implementation also done . here i have missed the - Deduplication of repeated results
+Can you refer the above prompt and give the sample prompt to implement the - Deduplication of repeated results
